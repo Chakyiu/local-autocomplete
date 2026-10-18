@@ -2,19 +2,19 @@
   "name": "local-autocomplete",
   "displayName": "Local Autocomplete",
   "description": "Inline code completions from a local LLM (Ollama, LM Studio, llama.cpp, vLLM), switchable per file, per language, or everywhere from the status bar.",
-  "version": "0.4.1",
+  "version": "0.4.3",
   "publisher": "ChakyiuLI",
   "license": "MIT",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ChakyiuLI/local-autocomplete.git"
+    "url": "https://github.com/chakyiu/local-autocomplete.git"
   },
   "bugs": {
-    "url": "https://github.com/ChakyiuLI/local-autocomplete/issues"
+    "url": "https://github.com/chakyiu/local-autocomplete/issues"
   },
-  "homepage": "https://github.com/ChakyiuLI/local-autocomplete#readme",
-  "changelog": "https://github.com/ChakyiuLI/local-autocomplete/blob/main/CHANGELOG.md",
+  "homepage": "https://github.com/chakyiu/local-autocomplete#readme",
+  "changelog": "https://github.com/chakyiu/local-autocomplete/blob/main/CHANGELOG.md",
   "engines": {
     "vscode": "^1.90.0"
   },
