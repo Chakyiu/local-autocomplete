@@ -21,7 +21,7 @@ Anything from ~1.5B up works; bigger models are better but slower. The default s
 
 ## Quick start
 
-Install the extension, start your server, then open the status bar item (bottom right, `✨ Autocomplete`) and pick **Select model…**. That's it — completions appear as ghost text as you type; press `Tab` to accept.
+Install the extension, start your server, then open the status bar item (bottom right, `✨ Autocomplete`) and pick **Select model…**. That's it — completions appear as ghost text as you type; press `Tab` to accept. Press `Alt+Enter` to request a completion at any time; the shortcut is changeable in Settings > Keyboard Shortcuts (`Local Autocomplete: Trigger Completion`).
 
 If the server is not on the default port, set `localAutocomplete.provider` and `localAutocomplete.endpoint`:
 
@@ -75,6 +75,7 @@ The status bar shows which switch decided the current file, and clicking it open
 | `Local Autocomplete: Toggle for Current Language` | Adds/removes the language in `disabledLanguages` |
 | `Local Autocomplete: Toggle for Current File` | Overrides for this file only |
 | `Local Autocomplete: Select Model` | Lists the models on the server and sets `localAutocomplete.model` |
+| `Local Autocomplete: Trigger Completion` | Requests an inline completion at the cursor. Default shortcut is `Alt+Enter`; change it in Settings > Keyboard Shortcuts (command id `localAutocomplete.triggerCompletion`). |
 | `Local Autocomplete: Generate Commit Message` | Drafts a commit message from the git diff. Also the sparkle button in the Source Control title bar |
 | `Local Autocomplete: Set API Key` | Stores a bearer token in your OS keychain (also clears the deprecated setting) |
 | `Local Autocomplete: Forget All Per-File Settings` | Drops every per-file override |

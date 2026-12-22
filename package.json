@@ -75,6 +75,11 @@
         "category": "Local Autocomplete"
       },
       {
+        "command": "localAutocomplete.triggerCompletion",
+        "title": "Trigger Completion",
+        "category": "Local Autocomplete"
+      },
+      {
         "command": "localAutocomplete.generateCommitMessage",
         "title": "Generate Commit Message",
         "icon": "$(sparkle)",
@@ -94,6 +99,13 @@
         "command": "localAutocomplete.showLog",
         "title": "Show Log",
         "category": "Local Autocomplete"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "localAutocomplete.triggerCompletion",
+        "key": "alt+enter",
+        "when": "editorTextFocus"
       }
     ],
     "menus": {
