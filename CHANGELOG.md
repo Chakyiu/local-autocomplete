@@ -4,6 +4,15 @@ All notable changes to this extension are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- **On-demand completion.** The command `Local Autocomplete: Trigger Completion`
+  (id `localAutocomplete.triggerCompletion`) requests an inline completion at the cursor, just like
+  an automatic one. It is bound to `Alt+Enter` by default and can be changed in Settings >
+  Keyboard Shortcuts like any other VS Code keybinding.
+
 ## [0.4.0] - 2026-10-14
 
 ### Added

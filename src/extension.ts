@@ -73,6 +73,11 @@ export function activate(context: vscode.ExtensionContext): void {
       enablement.setEnabledEverywhere(!enablement.enabledEverywhere()),
     ),
     vscode.commands.registerCommand('localAutocomplete.selectModel', () => selectModel(log, apiKeys)),
+    vscode.commands.registerCommand('localAutocomplete.triggerCompletion', () => {
+      const editor = vscode.window.activeTextEditor;
+      if (editor && isSupported(editor.document))
+        void vscode.commands.executeCommand('editor.action.inlineSuggest.trigger');
+    }),
     vscode.commands.registerCommand('localAutocomplete.generateCommitMessage', (argument?: unknown) =>
       commitMessages.run(argument),
     ),
